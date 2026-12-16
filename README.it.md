@@ -1,0 +1,121 @@
+# NuAnda Ordo
+
+**Le posizioni su Google, città per città.** NuAnda Ordo è il software di NuAnda per monitorare il posizionamento dei tuoi siti su Google. Inserisci le parole chiave, le città e i dispositivi (computer e cellulare) e ti mostra in che posizione esce ogni sito tra le prime 50, chi c'è sopra di te e come cambiano le posizioni nel tempo.
+
+[Pagina del programma e prova gratuita di 3 giorni](https://nuanda2.com/it/software/nuanda-ordo) · In spagnolo: [README.md](README.md) · In catalano: [README.ca.md](README.ca.md)
+
+> In questo repository c'è la documentazione di NuAnda Ordo: cosa fa, domande frequenti e segnalazioni di errori. Qui non si scarica il programma.
+
+![NuAnda Ordo](https://nuanda2.com/img/nuanda-ordo-it.webp)
+
+## Software per monitorare il posizionamento su Google
+
+Controllare a mano la posizione di un sito significa cercare ogni parola chiave una per una e annotare il risultato. NuAnda Ordo lo fa al posto tuo: gli dai parole chiave, città e dispositivi, e verifica dove esce il tuo sito, fino alle prime 50 posizioni.
+
+Per ogni parola chiave, città e dispositivo vedi:
+
+- la posizione, colorata per fascia (1-3, 4-10, 11-20, 21-50 o oltre);
+- la variazione rispetto a 1, 7 o 30 giorni prima;
+- la migliore posizione raggiunta e il grafico degli ultimi 30 giorni;
+- la pagina del tuo sito che compare su Google;
+- i siti che ti stanno sopra.
+
+Il lavoro è organizzato in progetti, uno per sito. Le sezioni del programma sono: Panoramica, Posizioni, Confronto città, Storico, Concorrenti, Aggiornamenti di Google, Progetti e Impostazioni.
+
+## Rank tracker per città: il posizionamento locale su Google
+
+I risultati di Google cambiano in base alla città da cui si fa la ricerca. Per questo ogni parola chiave viene controllata nelle città che scegli, e nella sezione Confronto città vedi le posizioni una accanto all'altra.
+
+Serve soprattutto per la SEO locale: se il tuo sito deve comparire a Milano, a Torino e a Bologna, vedi in quale delle tre esci meglio e dove devi lavorare di più.
+
+Questo è un programma da usare in prima persona. Se preferisci che sia qualcuno a lavorare sul posizionamento del tuo sito, guarda il nostro servizio di posizionamento SEO.
+
+## Posizioni su computer e su cellulare
+
+La posizione di un sito può essere diversa su computer e su cellulare. NuAnda Ordo esegue le ricerche di ogni dispositivo separatamente e ti permette di affiancare i risultati.
+
+Così capisci se una parola chiave funziona su entrambi i dispositivi o solo su uno.
+
+## Concorrenza su Google: chi c'è sopra di te
+
+Nella sezione Concorrenti vedi quali siti escono davanti al tuo. I concorrenti si trovano negli stessi risultati di Google che consulti per le tue parole chiave, quindi non devi inserirli tu.
+
+Puoi così confrontare il tuo sito con quelli che ti superano davvero in ogni ricerca.
+
+## Storico delle posizioni e aggiornamenti di Google
+
+Ogni controllo viene salvato, e la sezione Storico mostra come si sono mosse le posizioni nel tempo. Vedi se una parola chiave sale, scende o resta ferma.
+
+La sezione Aggiornamenti di Google aggiunge il contesto: quando le posizioni si spostano all'improvviso, controlli se è coinciso con un cambiamento del motore di ricerca.
+
+## Come fa le ricerche e dove restano i dati
+
+Le ricerche passano da un servizio di risultati (API) che scegli in Impostazioni tra vari fornitori: DataForSEO, SearchApi.io, Serper.dev e SerpApi. Il programma non apre il browser per cercare. Ti serve un account con il servizio scelto, che è un account del servizio stesso e non nostro.
+
+Dati, backup e registri restano sul tuo computer, nella cartella che scegli durante l'installazione. Alla chiusura del programma parte un backup automatico, e per installarlo non servono diritti di amministratore.
+
+Puoi anche importare ed esportare i dati.
+
+## Come iniziare a monitorare le posizioni passo dopo passo
+
+1. **Installa il programma** e scegli la cartella in cui salvare i dati.
+2. **Scegli il servizio di risultati** in Impostazioni e accedi con il tuo account.
+3. **Crea un progetto** per il tuo sito.
+4. **Aggiungi parole chiave**, città e dispositivi da controllare, oppure importali.
+5. **Consulta le posizioni**, il confronto tra città, i concorrenti e lo storico, ed esporta i report se ti servono.
+
+
+
+## Cosa fa
+
+- **Posizione per parola chiave.** Per ogni parola chiave vedi a che punto esce il tuo sito. Il programma legge fino alle prime 50 posizioni di Google.
+- **Città per città.** La stessa parola chiave viene controllata in ogni città che scegli, e il confronto tra città ti mostra dove esci meglio e dove peggio.
+- **Computer e cellulare.** Ogni ricerca si fa separatamente per computer e per cellulare, perché le posizioni possono essere diverse.
+- **Concorrenti.** Vedi chi c'è sopra di te. I concorrenti vengono dagli stessi risultati di Google in cui compare il tuo sito.
+- **Storico.** Le posizioni vengono salvate e puoi vedere come cambiano. Il programma ha anche una sezione dedicata agli aggiornamenti di Google.
+- **Un progetto per sito.** Ogni sito è un progetto, con le sue parole chiave, le sue città e i suoi dispositivi.
+
+## Per chi è
+
+Per professionisti SEO, agenzie e aziende con un sito che vogliono sapere in che posizione escono su Google in ogni città.
+
+## Sistemi
+
+Windows, Android
+
+## Installazione
+
+**Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
+
+Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
+
+## Domande frequenti
+
+**Fino a quale posizione legge il programma?**  
+Fino alle prime 50 posizioni dei risultati di Google per ogni parola chiave.
+
+**Mi serve un account con qualche servizio?**  
+Sì. Le ricerche si fanno con un servizio di risultati (API) che scegli in Impostazioni: DataForSEO, SearchApi.io, Serper.dev o SerpApi. Serve un account con il servizio, che è del servizio stesso.
+
+**Posso controllare le posizioni per città e per dispositivo?**  
+Sì. Ogni parola chiave viene controllata nelle città che scegli, e separatamente su computer e su cellulare.
+
+**Come scopro chi sono i miei concorrenti?**  
+Il programma li trova negli stessi risultati di Google in cui cerca il tuo sito e li mostra nella sezione Concorrenti.
+
+**Dove restano i dati e si possono esportare?**  
+Dati, backup e registri restano sul tuo computer, nella cartella che scegli durante l'installazione. Si possono anche importare ed esportare.
+
+**Su quali sistemi funziona?**  
+C'è un programma per Windows, che per installarsi non richiede diritti di amministratore, e anche un'app per Android. Sono indipendenti: il programma per computer e l'app per cellulare hanno ciascuno i propri dati.
+
+**Si può adattare alle esigenze della mia azienda?**  
+Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
+
+## Hai trovato un errore o vuoi una funzione?
+
+Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.
+
+---
+
+© NuAnda SEO Consulting S.L. · [nuanda2.com/it/](https://nuanda2.com/it/)
