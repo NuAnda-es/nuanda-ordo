@@ -12,6 +12,8 @@
 
 Controllare a mano la posizione di un sito significa cercare ogni parola chiave una per una e annotare il risultato. NuAnda Ordo lo fa al posto tuo: gli dai parole chiave, città e dispositivi, e verifica dove esce il tuo sito, fino alle prime 50 posizioni.
 
+![Panoramica di NuAnda Ordo con tutti i progetti: posizione media, Top 3, Top 10, keyword in salita e in calo e dettaglio di una keyword](https://nuanda2.com/img/nuanda-ordo-panoramica-it.webp)
+
 Per ogni parola chiave, città e dispositivo vedi:
 
 - la posizione, colorata per fascia (1-3, 4-10, 11-20, 21-50 o oltre);
@@ -26,19 +28,29 @@ Il lavoro è organizzato in progetti, uno per sito. Le sezioni del programma son
 
 I risultati di Google cambiano in base alla città da cui si fa la ricerca. Per questo ogni parola chiave viene controllata nelle città che scegli, e nella sezione Confronto città vedi le posizioni una accanto all'altra.
 
+Dalla versione 0.7.2 scegli anche il Google del paese (per esempio google.es o google.it) e la lingua di ricerca, e l'elenco delle città si adatta al paese.
+
+![Finestra Aggiungi keyword di NuAnda Ordo con il Google del paese, la lingua di ricerca e le città](https://nuanda2.com/img/nuanda-ordo-anadir-keyword-it.webp)
+
 Serve soprattutto per la SEO locale: se il tuo sito deve comparire a Milano, a Torino e a Bologna, vedi in quale delle tre esci meglio e dove devi lavorare di più.
 
 Questo è un programma da usare in prima persona. Se preferisci che sia qualcuno a lavorare sul posizionamento del tuo sito, guarda il nostro servizio di posizionamento SEO.
 
+![Confronto città in NuAnda Ordo: la stessa keyword a Barcellona e Girona, per dispositivo](https://nuanda2.com/img/nuanda-ordo-comparar-ciudades-it.webp)
+
 ## Posizioni su computer e su cellulare
 
 La posizione di un sito può essere diversa su computer e su cellulare. NuAnda Ordo esegue le ricerche di ogni dispositivo separatamente e ti permette di affiancare i risultati.
+
+![Posizioni del progetto NuAnda per keyword, città e dispositivo, con la variazione a 7 giorni e l'andamento a 30 giorni](https://nuanda2.com/img/nuanda-ordo-posiciones-it.webp)
 
 Così capisci se una parola chiave funziona su entrambi i dispositivi o solo su uno.
 
 ## Concorrenza su Google: chi c'è sopra di te
 
 Nella sezione Concorrenti vedi quali siti escono davanti al tuo. I concorrenti si trovano negli stessi risultati di Google che consulti per le tue parole chiave, quindi non devi inserirli tu.
+
+![Dettaglio di una keyword in NuAnda Ordo: posizione, grafico dello storico e siti che stanno sopra](https://nuanda2.com/img/nuanda-ordo-detalle-keyword-it.webp)
 
 Puoi così confrontare il tuo sito con quelli che ti superano davvero in ogni ricerca.
 
@@ -52,13 +64,15 @@ La sezione Aggiornamenti di Google aggiunge il contesto: quando le posizioni si 
 
 Le ricerche passano da un servizio di risultati (API) che scegli in Impostazioni tra vari fornitori: DataForSEO, SearchApi.io, Serper.dev e SerpApi. Il programma non apre il browser per cercare. Ti serve un account con il servizio scelto, che è un account del servizio stesso e non nostro.
 
+![Impostazioni di NuAnda Ordo con il servizio di ricerca DataForSEO attivo](https://nuanda2.com/img/nuanda-ordo-configuracion-it.webp)
+
 Dati, backup e registri restano sul tuo computer, nella cartella che scegli durante l'installazione. Alla chiusura del programma parte un backup automatico, e per installarlo non servono diritti di amministratore.
 
 Puoi anche importare ed esportare i dati.
 
 ## Come iniziare a monitorare le posizioni passo dopo passo
 
-1. **Installa il programma** e scegli la cartella in cui salvare i dati.
+1. **Installa il programma** su Windows o su Mac, ognuno con il suo installatore, e scegli la cartella in cui salvare i dati.
 2. **Scegli il servizio di risultati** in Impostazioni e accedi con il tuo account.
 3. **Crea un progetto** per il tuo sito.
 4. **Aggiungi parole chiave**, città e dispositivi da controllare, oppure importali.
@@ -81,11 +95,13 @@ Per professionisti SEO, agenzie e aziende con un sito che vogliono sapere in che
 
 ## Sistemi
 
-Windows, Android
+Windows, Mac, Android
 
 ## Installazione
 
 **Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
+
+**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, fai clic con il tasto destro sul file e scegli «Apri».
 
 Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
 
@@ -107,7 +123,13 @@ Il programma li trova negli stessi risultati di Google in cui cerca il tuo sito 
 Dati, backup e registri restano sul tuo computer, nella cartella che scegli durante l'installazione. Si possono anche importare ed esportare.
 
 **Su quali sistemi funziona?**  
-C'è un programma per Windows, che per installarsi non richiede diritti di amministratore, e anche un'app per Android. Sono indipendenti: il programma per computer e l'app per cellulare hanno ciascuno i propri dati.
+C'è un programma per Windows, che per installarsi non richiede diritti di amministratore, uno per Mac con chip Apple (M1 o successivo) e macOS 13 o successivo, e anche un'app per Android. Sono indipendenti: il programma per computer e l'app per cellulare hanno ciascuno i propri dati. È in italiano, spagnolo, catalano e inglese.
+
+**Cosa faccio se il Mac non apre l'installatore?**  
+L'installatore per Mac non ha un certificato Apple: viene firmato sul tuo Mac durante l'installazione. La prima volta fai doppio clic sul file .pkg e chiudi l'avviso di macOS. Poi vai in Impostazioni di Sistema › Privacy e sicurezza, fai clic su «Apri comunque» e conferma con la password del Mac.
+
+**Cosa porta la versione 0.7.2?**  
+Arriva per la prima volta su Mac, aggiunge il catalano come quarta lingua e ti fa scegliere il Google di ogni paese, la lingua di ricerca e le città di ogni paese. L'app per Android (versione 1.4.6), in revisione su Google Play, ha il nuovo pulsante «Escanear keywords», che aggiorna tutti i progetti con un tocco, e si attiva con il codice di prova di 3 giorni o di licenza che ricevi per email.
 
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.

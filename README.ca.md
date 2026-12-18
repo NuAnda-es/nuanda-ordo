@@ -12,6 +12,8 @@
 
 Saber en quina posició surt un web a Google obliga, si ho fas a mà, a cercar cada paraula clau una per una i apuntar el resultat. NuAnda Ordo ho fa per tu: li dones les paraules clau, les ciutats i els dispositius, i comprova on surt el teu web, fins a les 50 primeres posicions.
 
+![Panoràmica de NuAnda Ordo amb tots els projectes: posició mitjana, Top 3, Top 10, paraules clau que pugen i baixen i detall d'una paraula clau](https://nuanda2.com/img/nuanda-ordo-panoramica-ca.webp)
+
 Per a cada paraula clau, ciutat i dispositiu veus:
 
 - la posició, amb un color segons la franja (1-3, 4-10, 11-20, 21-50 o més avall);
@@ -26,19 +28,29 @@ El treball s'organitza en projectes, un per web. El programa té aquestes seccio
 
 Els resultats de Google canvien segons la ciutat des d'on es fa la cerca. Per això cada paraula clau es comprova a les ciutats que triïs, i a la secció Comparativa de ciutats veus les posicions una al costat de l'altra.
 
+Des de la versió 0.7.2 també tries el Google del país (per exemple google.es o google.it) i la llengua de cerca, i la llista de ciutats s'adapta al país.
+
+![Finestra per afegir una paraula clau a NuAnda Ordo amb el Google del país, la llengua de cerca i les ciutats](https://nuanda2.com/img/nuanda-ordo-anadir-keyword-ca.webp)
+
 És útil per al SEO local: si el teu web ha d'aparèixer a Girona, a Tarragona i a Lleida, veus a quina de les tres surts millor i a quina has de dedicar-hi més feina.
 
 Aquest és un programa per fer-ho tu mateix. Si prefereixes que algú treballi el posicionament del teu web, mira el nostre servei de posicionament SEO.
 
+![Comparació de ciutats a NuAnda Ordo: la mateixa paraula clau a Barcelona i Girona, per dispositiu](https://nuanda2.com/img/nuanda-ordo-comparar-ciudades-ca.webp)
+
 ## Posicions a l'ordinador i al mòbil
 
 La posició d'un web pot ser diferent a l'ordinador i al mòbil. NuAnda Ordo fa les cerques de cada dispositiu per separat i et deixa veure les posicions de tots dos una al costat de l'altra.
+
+![Posicions del projecte NuAnda per paraula clau, ciutat i dispositiu, amb la variació de 7 dies i la tendència de 30 dies](https://nuanda2.com/img/nuanda-ordo-posiciones-ca.webp)
 
 Així saps si una paraula clau et funciona als dos dispositius o només a un.
 
 ## Competència a Google: qui hi ha per sobre teu
 
 A la secció Competidors veus quins webs surten per davant del teu. Els competidors es troben als mateixos resultats de Google que consultes per a les teves paraules clau, de manera que no cal que els introdueixis tu.
+
+![Detall d'una paraula clau a NuAnda Ordo: posició, gràfic de l'historial i webs que surten per sobre](https://nuanda2.com/img/nuanda-ordo-detalle-keyword-ca.webp)
 
 Amb això pots comparar el teu web amb els que realment t'estan passant per davant a cada cerca.
 
@@ -52,13 +64,15 @@ La secció Actualitzacions de Google hi afegeix el context: quan les posicions e
 
 Les cerques passen per un servei de resultats (API) que tries a Configuració entre diversos proveïdors: DataForSEO, SearchApi.io, Serper.dev i SerpApi. El programa no obre el navegador per cercar. Necessites un compte amb el servei que triïs, que és un compte del mateix servei i no nostre.
 
+![Configuració de NuAnda Ordo amb el servei de cerca DataForSEO actiu](https://nuanda2.com/img/nuanda-ordo-configuracion-ca.webp)
+
 Les dades, les còpies de seguretat i els registres es queden al teu ordinador, a la carpeta que tries en instal·lar-lo. En tancar el programa es fa una còpia de seguretat automàtica, i per instal·lar-lo no calen drets d'administrador.
 
 També pots importar i exportar les dades.
 
 ## Com començar a seguir les posicions pas a pas
 
-1. **Instal·la el programa** i tria la carpeta on vols desar les dades.
+1. **Instal·la el programa** a Windows o a Mac, cadascun amb el seu instal·lador, i tria la carpeta on vols desar les dades.
 2. **Tria el servei de resultats** a Configuració i entra-hi amb el teu compte.
 3. **Crea un projecte** per al teu web.
 4. **Afegeix les paraules clau**, les ciutats i els dispositius que vols comprovar, o importa-les.
@@ -81,11 +95,13 @@ Per a professionals del SEO, agències i empreses amb web que volen saber en qui
 
 ## Sistemes
 
-Windows, Android
+Windows, Mac, Android
 
 ## Instal·lació
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
+
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, fes clic amb el botó dret al fitxer i tria «Obre».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
@@ -107,7 +123,13 @@ El programa els troba als mateixos resultats de Google on cerca el teu web i els
 Les dades, les còpies de seguretat i els registres es queden al teu ordinador, a la carpeta que tries en instal·lar-lo. També es poden importar i exportar.
 
 **En quins sistemes funciona?**  
-Hi ha un programa per a Windows, que no necessita drets d'administrador per instal·lar-se, i també una aplicació per a Android. Són independents: el programa de l'ordinador i l'aplicació del mòbil tenen cadascun les seves dades.
+Hi ha un programa per a Windows, que no necessita drets d'administrador per instal·lar-se, un per a Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior, i també una aplicació per a Android. Són independents: el programa de l'ordinador i l'aplicació del mòbil tenen cadascun les seves dades. Està en català, castellà, italià i anglès.
+
+**Què faig si el Mac no obre l'instal·lador?**  
+L'instal·lador per a Mac no porta certificat d'Apple: se signa al teu propi Mac durant la instal·lació. La primera vegada, fes doble clic al fitxer .pkg i tanca l'avís de macOS. Després ves a Configuració del Sistema › Privacitat i seguretat, fes clic a «Obre igualment» i confirma amb la contrasenya del Mac.
+
+**Què porta la versió 0.7.2?**  
+Arriba per primera vegada a Mac, afegeix el català com a quarta llengua i et deixa triar el Google de cada país, la llengua de cerca i les ciutats de cada país. L'app per a Android (versió 1.4.6), en revisió a Google Play, estrena el botó «Escanear keywords», que actualitza tots els projectes amb un toc, i s'activa amb el codi de prova de 3 dies o de llicència que reps per correu.
 
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats, amb el servei de programari a mida.
