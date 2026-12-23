@@ -134,6 +134,22 @@ Arriba per primera vegada a Mac, afegeix el català com a quarta llengua i et de
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats, amb el servei de programari a mida.
 
+## Novetats
+
+**Versió actual: 0.9.8** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.9.8 · 22/12/2026
+
+- Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
+
+### 0.9.7 · 22/12/2026
+
+- Només per a Windows: actualització més segura. Si alguna cosa falla, es conserva sencera la versió anterior.
+
+### 0.9.6 · 22/12/2026
+
+- Només per a Mac: nou paquet que retira les restes de la versió anterior.
+
 ## Has trobat un error o vols una funció?
 
 Obre un avís a [Issues](../../issues) indicant la versió del programa, el sistema i què ha passat. No hi posis contrasenyes ni dades d'accés.

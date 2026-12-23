@@ -137,6 +137,22 @@ En tu ordenador, en una base de datos local, con copia de seguridad automática 
 **¿Puedo ver la posición por ciudad y en móvil y escritorio?**  
 Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Sevilla u otras) y eliges escritorio, móvil o los dos. Cada combinación se guarda por separado y una pantalla de comparación junta las ciudades. Con Serper.dev solo hay escritorio.
 
+## Novedades
+
+**Versión actual: 0.9.8** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.9.8 · 22/12/2026
+
+- Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
+
+### 0.9.7 · 22/12/2026
+
+- Solo para Windows: actualización más segura. Si algo falla, se conserva entera la versión anterior.
+
+### 0.9.6 · 22/12/2026
+
+- Solo para Mac: nuevo paquete que retira los restos de la versión anterior.
+
 ## ¿Has encontrado un error o quieres una función?
 
 Abre un aviso en [Issues](../../issues) indicando versión del programa, sistema y qué ha pasado. No pongas contraseñas ni datos de acceso.

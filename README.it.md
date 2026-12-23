@@ -134,6 +134,22 @@ Arriva per la prima volta su Mac, aggiunge il catalano come quarta lingua e ti f
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
 
+## Novità
+
+**Versione attuale: 0.9.8** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.9.8 · 22/12/2026
+
+- Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
+
+### 0.9.7 · 22/12/2026
+
+- Solo per Windows: aggiornamento più sicuro. Se qualcosa non riesce, resta la versione di prima, intera.
+
+### 0.9.6 · 22/12/2026
+
+- Solo per Mac: nuovo pacchetto che toglie i resti della versione precedente.
+
 ## Hai trovato un errore o vuoi una funzione?
 
 Apri una segnalazione in [Issues](../../issues) indicando versione del programma, sistema e cosa è successo. Non inserire password né dati di accesso.
