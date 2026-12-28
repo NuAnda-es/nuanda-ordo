@@ -53,6 +53,8 @@ Cada comprobación queda guardada con su fuente y su fecha, así que el historia
 
 El programa también tiene un apartado con notas sobre las actualizaciones de Google, para que puedas contrastar un cambio de posiciones con lo que estaba pasando en el buscador en esas fechas.
 
+Si una posición baja, repasa los factores de posicionamiento en Google antes de cambiar nada.
+
 ## Competencia: quién sale por encima de ti
 
 Cuando el programa busca una keyword, guarda los resultados que aparecen antes que tu web. De ahí sale la sección de competencia: las webs que están por encima de ti en cada búsqueda, ciudad y dispositivo.
@@ -81,8 +83,6 @@ Al pulsar «Actualizar posiciones», busca cada keyword, ciudad y dispositivo y 
 
 Funciona en Windows y en Mac con chip Apple, con un instalador para cada sistema. También está la app para Android, disponible en Google Play, que funciona sola en el móvil y guarda sus propios datos. Si quieres que además te ayudemos con el SEO, mira nuestro servicio de posicionamiento SEO.
 
-
-
 ## Qué hace
 
 - **Posiciones por ciudad.** Marcas las ciudades en las que te interesa salir, como Madrid, Barcelona, Valencia o Sevilla, y ves la posición de cada keyword en cada una. Una misma búsqueda no da lo mismo en todas partes.
@@ -98,13 +98,13 @@ Para responsables de SEO, agencias, tiendas online y empresas con una o varias w
 
 ## Sistemas
 
-Windows, Mac, Android
+Windows, macOS, Android
 
 ## Instalación
 
 **Windows.** El instalador no lleva certificado de firma de código: si Windows SmartScreen lo detiene, pulsa «Más información» › «Ejecutar de todas formas».
 
-**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, haz clic con el botón derecho en el archivo y elige «Abrir».
+**Mac.** El instalador no lleva certificado de Apple: si macOS lo bloquea la primera vez, ve a Ajustes del Sistema › Privacidad y seguridad y pulsa «Abrir igualmente».
 
 Después abre el programa y ve a **Ajustes › Introducir código** para activar el código que recibes por correo.
 
@@ -114,7 +114,7 @@ Después abre el programa y ve a **Ajustes › Introducir código** para activar
 Uno de estos cuatro, con tu propia clave: DataForSEO (el que recomendamos), SearchApi.io, Serper.dev o SerpApi. Cada uno tiene sus condiciones y Serper.dev solo sirve para escritorio. Las posiciones se leen siempre a través de uno de estos servicios.
 
 **¿Cuesta algo usarlo?**  
-Las búsquedas las cobra el servicio que elijas, según sus propias condiciones; NuAnda no cobra ninguna suscripción por ellas. Para saber cómo adquirir el programa, pídenos información.
+Las búsquedas las cobra el servicio que elijas, según sus propias condiciones; NuAnda no cobra ninguna suscripción por ellas. La licencia del programa cuesta 99 € al año, IVA no incluido, y antes puedes probarlo gratis 3 días.
 
 **¿En qué sistemas funciona?**  
 En Windows y en Mac con chip Apple (M1 o posterior) y macOS 13 o posterior, y en el móvil con la app para Android. Está en español, catalán, italiano e inglés.
@@ -126,7 +126,7 @@ El instalador para Mac no lleva certificado de Apple: se firma en tu propio Mac 
 Sí. La app NuAnda Ordo para Android está en Google Play y funciona sola en el móvil, con sus propios datos. El mismo código de licencia sirve también en el móvil.
 
 **¿Qué trae la versión 0.7.2?**  
-Llega por primera vez a Mac, añade el catalán como cuarto idioma y te deja elegir el Google de cada país, el idioma de búsqueda y las ciudades de cada país. La app para Android (versión 1.4.6), en revisión en Google Play, estrena el botón «Escanear keywords», que actualiza todos los proyectos con un toque, y se activa con el código de prueba de 3 días o de licencia que te llega por correo.
+Llega por primera vez a Mac, añade el catalán como cuarto idioma y te deja elegir el Google de cada país, el idioma de búsqueda y las ciudades de cada país. La app para Android (versión 1.4.6) estrena el botón «Escanear keywords», que actualiza todos los proyectos con un toque, y se activa con el código de prueba de 3 días o de licencia que te llega por correo.
 
 **¿Se sincronizan el programa del ordenador y la app de Android?**  
 No. Cada uno guarda sus propios datos y no están conectados entre sí.
@@ -139,17 +139,17 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.9.8** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.9.8.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
 
-### 0.9.8 · 22/12/2026
+### 0.9.8
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
 
-### 0.9.7 · 22/12/2026
+### 0.9.7
 
 - Solo para Windows: actualización más segura. Si algo falla, se conserva entera la versión anterior.
 
-### 0.9.6 · 22/12/2026
+### 0.9.6
 
 - Solo para Mac: nuevo paquete que retira los restos de la versión anterior.
 

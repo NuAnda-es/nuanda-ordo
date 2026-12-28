@@ -60,6 +60,8 @@ Cada comprovació queda desada, i la secció Historial mostra com s'han mogut le
 
 La secció Actualitzacions de Google hi afegeix el context: quan les posicions es mouen de cop, hi consultes si ha coincidit amb un canvi del cercador.
 
+Si una posició baixa, repassa els factors de posicionament a Google abans de canviar res.
+
 ## Com fa les cerques i on es desen les dades
 
 Les cerques passen per un servei de resultats (API) que tries a Configuració entre diversos proveïdors: DataForSEO, SearchApi.io, Serper.dev i SerpApi. El programa no obre el navegador per cercar. Necessites un compte amb el servei que triïs, que és un compte del mateix servei i no nostre.
@@ -78,8 +80,6 @@ També pots importar i exportar les dades.
 4. **Afegeix les paraules clau**, les ciutats i els dispositius que vols comprovar, o importa-les.
 5. **Consulta les posicions**, la comparativa de ciutats, els competidors i l'historial, i exporta els informes si els necessites.
 
-
-
 ## Què fa
 
 - **Posició per paraula clau.** Per a cada paraula clau veus en quin lloc surt el teu web. El programa llegeix fins a les 50 primeres posicions de Google.
@@ -95,13 +95,13 @@ Per a professionals del SEO, agències i empreses amb web que volen saber en qui
 
 ## Sistemes
 
-Windows, Mac, Android
+Windows, macOS, Android
 
 ## Instal·lació
 
 **Windows.** L'instal·lador no porta certificat de signatura de codi: si Windows SmartScreen l'atura, prem «Més informació» › «Executa igualment».
 
-**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, fes clic amb el botó dret al fitxer i tria «Obre».
+**Mac.** L'instal·lador no porta certificat d'Apple: si macOS el bloqueja la primera vegada, ves a Configuració del Sistema › Privacitat i seguretat i prem «Obre igualment».
 
 Després obre el programa i ves a **Configuració › Introdueix el codi** per activar el codi que reps per correu.
 
@@ -129,24 +129,24 @@ Hi ha un programa per a Windows, que no necessita drets d'administrador per inst
 L'instal·lador per a Mac no porta certificat d'Apple: se signa al teu propi Mac durant la instal·lació. La primera vegada, fes doble clic al fitxer .pkg i tanca l'avís de macOS. Després ves a Configuració del Sistema › Privacitat i seguretat, fes clic a «Obre igualment» i confirma amb la contrasenya del Mac.
 
 **Què porta la versió 0.7.2?**  
-Arriba per primera vegada a Mac, afegeix el català com a quarta llengua i et deixa triar el Google de cada país, la llengua de cerca i les ciutats de cada país. L'app per a Android (versió 1.4.6), en revisió a Google Play, estrena el botó «Escanear keywords», que actualitza tots els projectes amb un toc, i s'activa amb el codi de prova de 3 dies o de llicència que reps per correu.
+Arriba per primera vegada a Mac, afegeix el català com a quarta llengua i et deixa triar el Google de cada país, la llengua de cerca i les ciutats de cada país. L'app per a Android (versió 1.4.6) estrena el botó «Escanear keywords», que actualitza tots els projectes amb un toc, i s'activa amb el codi de prova de 3 dies o de llicència que reps per correu.
 
 **Es pot adaptar a les necessitats de la meva empresa?**  
 Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a les teves necessitats, amb el servei de programari a mida.
 
 ## Novetats
 
-**Versió actual: 0.9.8** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.9.8.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
 
-### 0.9.8 · 22/12/2026
+### 0.9.8
 
 - Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
 
-### 0.9.7 · 22/12/2026
+### 0.9.7
 
 - Només per a Windows: actualització més segura. Si alguna cosa falla, es conserva sencera la versió anterior.
 
-### 0.9.6 · 22/12/2026
+### 0.9.6
 
 - Només per a Mac: nou paquet que retira les restes de la versió anterior.
 

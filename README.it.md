@@ -60,6 +60,8 @@ Ogni controllo viene salvato, e la sezione Storico mostra come si sono mosse le 
 
 La sezione Aggiornamenti di Google aggiunge il contesto: quando le posizioni si spostano all'improvviso, controlli se è coinciso con un cambiamento del motore di ricerca.
 
+Se una posizione scende, ripassa i fattori di posizionamento su Google prima di cambiare qualcosa.
+
 ## Come fa le ricerche e dove restano i dati
 
 Le ricerche passano da un servizio di risultati (API) che scegli in Impostazioni tra vari fornitori: DataForSEO, SearchApi.io, Serper.dev e SerpApi. Il programma non apre il browser per cercare. Ti serve un account con il servizio scelto, che è un account del servizio stesso e non nostro.
@@ -78,8 +80,6 @@ Puoi anche importare ed esportare i dati.
 4. **Aggiungi parole chiave**, città e dispositivi da controllare, oppure importali.
 5. **Consulta le posizioni**, il confronto tra città, i concorrenti e lo storico, ed esporta i report se ti servono.
 
-
-
 ## Cosa fa
 
 - **Posizione per parola chiave.** Per ogni parola chiave vedi a che punto esce il tuo sito. Il programma legge fino alle prime 50 posizioni di Google.
@@ -95,13 +95,13 @@ Per professionisti SEO, agenzie e aziende con un sito che vogliono sapere in che
 
 ## Sistemi
 
-Windows, Mac, Android
+Windows, macOS, Android
 
 ## Installazione
 
 **Windows.** L'installatore non ha un certificato di firma del codice: se Windows SmartScreen lo ferma, premi «Ulteriori informazioni» › «Esegui comunque».
 
-**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, fai clic con il tasto destro sul file e scegli «Apri».
+**Mac.** L'installatore non ha un certificato Apple: se macOS lo blocca la prima volta, vai in Impostazioni di Sistema › Privacy e sicurezza e premi «Apri comunque».
 
 Poi apri il programma e vai in **Impostazioni › Inserisci codice** per attivare il codice ricevuto per email.
 
@@ -129,24 +129,24 @@ C'è un programma per Windows, che per installarsi non richiede diritti di ammin
 L'installatore per Mac non ha un certificato Apple: viene firmato sul tuo Mac durante l'installazione. La prima volta fai doppio clic sul file .pkg e chiudi l'avviso di macOS. Poi vai in Impostazioni di Sistema › Privacy e sicurezza, fai clic su «Apri comunque» e conferma con la password del Mac.
 
 **Cosa porta la versione 0.7.2?**  
-Arriva per la prima volta su Mac, aggiunge il catalano come quarta lingua e ti fa scegliere il Google di ogni paese, la lingua di ricerca e le città di ogni paese. L'app per Android (versione 1.4.6), in revisione su Google Play, ha il nuovo pulsante «Escanear keywords», che aggiorna tutti i progetti con un tocco, e si attiva con il codice di prova di 3 giorni o di licenza che ricevi per email.
+Arriva per la prima volta su Mac, aggiunge il catalano come quarta lingua e ti fa scegliere il Google di ogni paese, la lingua di ricerca e le città di ogni paese. L'app per Android (versione 1.4.6) ha il nuovo pulsante «Escanear keywords», che aggiorna tutti i progetti con un tocco, e si attiva con il codice di prova di 3 giorni o di licenza che ricevi per email.
 
 **Si può adattare alle esigenze della mia azienda?**  
 Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura per le tue esigenze, con il servizio di software su misura.
 
 ## Novità
 
-**Versione attuale: 0.9.8** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.9.8.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
 
-### 0.9.8 · 22/12/2026
+### 0.9.8
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
 
-### 0.9.7 · 22/12/2026
+### 0.9.7
 
 - Solo per Windows: aggiornamento più sicuro. Se qualcosa non riesce, resta la versione di prima, intera.
 
-### 0.9.6 · 22/12/2026
+### 0.9.6
 
 - Solo per Mac: nuovo pacchetto che toglie i resti della versione precedente.
 
