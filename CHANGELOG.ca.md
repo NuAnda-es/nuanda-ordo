@@ -1,5 +1,11 @@
 # Novetats de NuAnda Ordo
 
+## 0.13.0
+
+- Portes a Ordo les paraules clau de NuAnda Perspicua: arrossegues el fitxer de consultes, mires els clics, les impressions i la posició mitjana i tries quines vols seguir.
+- Ho trobes a «Importar / Exportar». Les paraules clau que ja segueixes no es mostren i, si el web del fitxer ja és a Ordo, el projecte surt triat.
+- Llegir el fitxer no gasta cerques. Si té més de 5.000 consultes, Ordo es queda amb les 5.000 que tenen més impressions.
+
 ## 0.12.0
 
 - Veus la posició del teu negoci a Google Maps, amb la valoració i les ressenyes al costat de les dels competidors, per a les paraules clau que triïs.

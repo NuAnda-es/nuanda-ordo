@@ -142,7 +142,13 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.12.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.13.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.13.0
+
+- Porti in Ordo le parole chiave di NuAnda Perspicua: trascini il file delle query, guardi clic, impressioni e posizione media e scegli quali seguire.
+- Lo trovi in «Importa / Esporta». Le parole chiave che segui già non compaiono e, se il sito del file è già in Ordo, il progetto è già scelto.
+- Leggere il file non consuma ricerche. Se contiene più di 5.000 query, Ordo tiene le 5.000 con più impressioni.
 
 ### 0.12.0
 
@@ -158,15 +164,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 - «Trova keyword» ti aiuta a scoprire parole chiave nuove.
 - Le ricerche al mese e «Trova keyword» usano il tuo account DataForSEO, che è a pagamento. Vedi il costo prima di ogni richiesta.
 - Se vuoi, Ordo cerca il tuo sito anche nelle risposte dell'IA. L'opzione è spenta, perché può consumare ricerche in più.
-
-### 0.10.0
-
-- Report in PDF per il cliente, con il tuo logo.
-- Storico completo di ogni parola chiave, con gli aggiornamenti di Google segnalati.
-- Dopo ogni aggiornamento vedi che cosa è cambiato e puoi confrontare il tuo sito con quelli dei concorrenti.
-- Preferite, etichette, note e pagina desiderata per ogni parola chiave.
-- La tabella si legge meglio, si ordina e ha i filtri. Puoi anche aggiungere molte parole chiave insieme.
-- Nessuna di queste novità consuma ricerche in più nel servizio che usi.
 
 ## Hai trovato un errore o vuoi una funzione?
 

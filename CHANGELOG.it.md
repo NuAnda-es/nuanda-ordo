@@ -1,5 +1,11 @@
 # Novità di NuAnda Ordo
 
+## 0.13.0
+
+- Porti in Ordo le parole chiave di NuAnda Perspicua: trascini il file delle query, guardi clic, impressioni e posizione media e scegli quali seguire.
+- Lo trovi in «Importa / Esporta». Le parole chiave che segui già non compaiono e, se il sito del file è già in Ordo, il progetto è già scelto.
+- Leggere il file non consuma ricerche. Se contiene più di 5.000 query, Ordo tiene le 5.000 con più impressioni.
+
 ## 0.12.0
 
 - Vedi la posizione della tua attività su Google Maps, con voto e recensioni accanto a quelli dei concorrenti, per le parole chiave che scegli.

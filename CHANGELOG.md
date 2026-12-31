@@ -1,5 +1,11 @@
 # Novedades de NuAnda Ordo
 
+## 0.13.0
+
+- Llevas a Ordo las palabras clave de NuAnda Perspicua: arrastras el archivo de consultas, miras los clics, las impresiones y la posición media y eliges cuáles seguir.
+- Lo encuentras en «Importar / Exportar». Las palabras clave que ya sigues no se muestran y, si la web del archivo ya está en Ordo, el proyecto sale elegido.
+- Leer el archivo no gasta búsquedas. Si tiene más de 5.000 consultas, Ordo se queda con las 5.000 que tienen más impresiones.
+
 ## 0.12.0
 
 - Ves la posición de tu negocio en Google Maps, con la valoración y las reseñas junto a las de los competidores, para las palabras clave que elijas.

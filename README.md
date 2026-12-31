@@ -145,7 +145,13 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.12.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.13.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.13.0
+
+- Llevas a Ordo las palabras clave de NuAnda Perspicua: arrastras el archivo de consultas, miras los clics, las impresiones y la posición media y eliges cuáles seguir.
+- Lo encuentras en «Importar / Exportar». Las palabras clave que ya sigues no se muestran y, si la web del archivo ya está en Ordo, el proyecto sale elegido.
+- Leer el archivo no gasta búsquedas. Si tiene más de 5.000 consultas, Ordo se queda con las 5.000 que tienen más impresiones.
 
 ### 0.12.0
 
@@ -161,15 +167,6 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 - «Buscar keywords» te ayuda a descubrir palabras clave nuevas.
 - Las búsquedas al mes y «Buscar keywords» usan tu cuenta de DataForSEO, que es de pago. Ves el coste antes de cada consulta.
 - Si quieres, Ordo también busca tu web en las respuestas de IA. La opción viene desactivada, porque puede gastar búsquedas de más.
-
-### 0.10.0
-
-- Informe en PDF para el cliente, con tu logo.
-- Historial completo de cada palabra clave, con las actualizaciones de Google señaladas.
-- Después de cada actualización ves qué ha cambiado, y puedes comparar tu web con las de tus competidores.
-- Favoritas, etiquetas, notas y página deseada para cada palabra clave.
-- La tabla se lee mejor, se ordena y tiene filtros. También puedes añadir muchas palabras clave a la vez.
-- Ninguna de estas novedades gasta búsquedas de más en el servicio que utilizas.
 
 ## ¿Has encontrado un error o quieres una función?
 

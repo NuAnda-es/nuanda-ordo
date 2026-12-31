@@ -142,7 +142,13 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.12.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.13.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.13.0
+
+- Portes a Ordo les paraules clau de NuAnda Perspicua: arrossegues el fitxer de consultes, mires els clics, les impressions i la posició mitjana i tries quines vols seguir.
+- Ho trobes a «Importar / Exportar». Les paraules clau que ja segueixes no es mostren i, si el web del fitxer ja és a Ordo, el projecte surt triat.
+- Llegir el fitxer no gasta cerques. Si té més de 5.000 consultes, Ordo es queda amb les 5.000 que tenen més impressions.
 
 ### 0.12.0
 
@@ -158,15 +164,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 - «Troba paraules clau» t'ajuda a descobrir paraules clau noves.
 - Les cerques al mes i «Troba paraules clau» fan servir el teu compte de DataForSEO, que és de pagament. Veus el cost abans de cada consulta.
 - Si vols, Ordo també busca el teu web a les respostes d'IA. L'opció ve desactivada, perquè pot gastar cerques de més.
-
-### 0.10.0
-
-- Informe en PDF per al client, amb el teu logotip.
-- Historial complet de cada paraula clau, amb les actualitzacions de Google assenyalades.
-- Després de cada actualització veus què ha canviat, i pots comparar el teu web amb els dels teus competidors.
-- Preferides, etiquetes, notes i pàgina desitjada per a cada paraula clau.
-- La taula es llegeix millor, s'ordena i té filtres. També pots afegir moltes paraules clau alhora.
-- Cap d'aquestes novetats gasta cerques de més en el servei que fas servir.
 
 ## Has trobat un error o vols una funció?
 
