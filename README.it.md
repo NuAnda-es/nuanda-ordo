@@ -142,7 +142,14 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.11.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.12.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.12.0
+
+- Vedi la posizione della tua attività su Google Maps, con voto e recensioni accanto a quelli dei concorrenti, per le parole chiave che scegli.
+- Google Maps è spento all'inizio e funziona per città. Ogni parola chiave e città consuma una ricerca in più, la stessa per computer e cellulare.
+- Ordo riconosce la tua attività dal sito. Se la scheda su Maps non lo mostra, scrivi il nome dell'attività.
+- Gli aggiornamenti automatici possono usare la coda lenta di DataForSEO: costano circa il 70% in meno. I risultati arrivano di solito entro un'ora, a volte più tardi. L'opzione è spenta all'inizio.
 
 ### 0.11.0
 
@@ -160,14 +167,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 - Preferite, etichette, note e pagina desiderata per ogni parola chiave.
 - La tabella si legge meglio, si ordina e ha i filtri. Puoi anche aggiungere molte parole chiave insieme.
 - Nessuna di queste novità consuma ricerche in più nel servizio che usi.
-
-### 0.9.10
-
-- Prima di aggiornare vedi quante ricerche farai e, se il tuo servizio lo indica, quante te ne restano. Puoi fermare l'aggiornamento e continuarlo dopo.
-- L'aggiornamento automatico funziona con tutti i servizi di ricerca e puoi impostare un limite di ricerche all'ora.
-- Esporti solo il progetto che scegli e puoi importare i CSV salvati con Excel.
-- Se i dati si rovinano, Ordo ti propone di recuperare l'ultima copia. Le copie automatiche vecchie si riducono da sole; quelle fatte a mano non si toccano.
-- La licenza non risulta più scaduta quando manca internet: basta collegarsi per confermarla.
 
 ## Hai trovato un errore o vuoi una funzione?
 

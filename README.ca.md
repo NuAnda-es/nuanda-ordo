@@ -142,7 +142,14 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.11.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.12.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.12.0
+
+- Veus la posició del teu negoci a Google Maps, amb la valoració i les ressenyes al costat de les dels competidors, per a les paraules clau que triïs.
+- Google Maps ve desactivat i funciona per ciutat. Cada paraula clau i ciutat gasta una cerca més, la mateixa per a ordinador i mòbil.
+- Ordo reconeix el teu negoci pel web. Si la fitxa de Maps no el mostra, escrius el nom del negoci.
+- Les actualitzacions automàtiques poden fer servir la cua lenta de DataForSEO: costen al voltant d'un 70 % menys. Els resultats solen arribar en una hora, a vegades més tard. L'opció ve desactivada.
 
 ### 0.11.0
 
@@ -160,14 +167,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 - Preferides, etiquetes, notes i pàgina desitjada per a cada paraula clau.
 - La taula es llegeix millor, s'ordena i té filtres. També pots afegir moltes paraules clau alhora.
 - Cap d'aquestes novetats gasta cerques de més en el servei que fas servir.
-
-### 0.9.10
-
-- Abans d'actualitzar veus quantes cerques faràs i, si el teu servei ho indica, quantes te'n queden. Pots aturar l'actualització i continuar-la després.
-- L'actualització automàtica funciona amb tots els serveis de cerca i pots posar un límit de cerques per hora.
-- Exportes només el projecte que triïs i pots importar els CSV desats amb Excel.
-- Si les dades es fan malbé, Ordo et proposa recuperar l'última còpia. Les còpies automàtiques antigues es redueixen soles; les que fas a mà no es toquen.
-- La llicència ja no apareix com a caducada quan no hi ha internet: només cal connectar-se per confirmar-la.
 
 ## Has trobat un error o vols una funció?
 

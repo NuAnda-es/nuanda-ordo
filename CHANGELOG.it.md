@@ -1,5 +1,12 @@
 # Novità di NuAnda Ordo
 
+## 0.12.0
+
+- Vedi la posizione della tua attività su Google Maps, con voto e recensioni accanto a quelli dei concorrenti, per le parole chiave che scegli.
+- Google Maps è spento all'inizio e funziona per città. Ogni parola chiave e città consuma una ricerca in più, la stessa per computer e cellulare.
+- Ordo riconosce la tua attività dal sito. Se la scheda su Maps non lo mostra, scrivi il nome dell'attività.
+- Gli aggiornamenti automatici possono usare la coda lenta di DataForSEO: costano circa il 70% in meno. I risultati arrivano di solito entro un'ora, a volte più tardi. L'opzione è spenta all'inizio.
+
 ## 0.11.0
 
 - Vedi dove compare davvero il tuo sito su Google: risposta dell'IA, immagini, mappa, video, notizie e altri elementi. Le icone compaiono dal primo aggiornamento fatto con questa versione, se il tuo servizio di ricerca fornisce questo dato.

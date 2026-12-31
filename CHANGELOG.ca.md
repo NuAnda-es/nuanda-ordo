@@ -1,5 +1,12 @@
 # Novetats de NuAnda Ordo
 
+## 0.12.0
+
+- Veus la posició del teu negoci a Google Maps, amb la valoració i les ressenyes al costat de les dels competidors, per a les paraules clau que triïs.
+- Google Maps ve desactivat i funciona per ciutat. Cada paraula clau i ciutat gasta una cerca més, la mateixa per a ordinador i mòbil.
+- Ordo reconeix el teu negoci pel web. Si la fitxa de Maps no el mostra, escrius el nom del negoci.
+- Les actualitzacions automàtiques poden fer servir la cua lenta de DataForSEO: costen al voltant d'un 70 % menys. Els resultats solen arribar en una hora, a vegades més tard. L'opció ve desactivada.
+
 ## 0.11.0
 
 - Veus on surt de veritat el teu web a Google: resposta d'IA, imatges, mapa, vídeos, notícies i altres elements. Les icones surten a partir de la primera actualització feta amb aquesta versió, si el teu servei de cerca dona aquesta dada.
