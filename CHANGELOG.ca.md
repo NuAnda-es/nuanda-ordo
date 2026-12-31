@@ -1,5 +1,14 @@
 # Novetats de NuAnda Ordo
 
+## 0.10.0
+
+- Informe en PDF per al client, amb el teu logotip.
+- Historial complet de cada paraula clau, amb les actualitzacions de Google assenyalades.
+- Després de cada actualització veus què ha canviat, i pots comparar el teu web amb els dels teus competidors.
+- Preferides, etiquetes, notes i pàgina desitjada per a cada paraula clau.
+- La taula es llegeix millor, s'ordena i té filtres. També pots afegir moltes paraules clau alhora.
+- Cap d'aquestes novetats gasta cerques de més en el servei que fas servir.
+
 ## 0.9.10
 
 - Abans d'actualitzar veus quantes cerques faràs i, si el teu servei ho indica, quantes te'n queden. Pots aturar l'actualització i continuar-la després.

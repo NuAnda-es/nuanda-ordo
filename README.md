@@ -145,7 +145,16 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.9.10.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.10.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.10.0
+
+- Informe en PDF para el cliente, con tu logo.
+- Historial completo de cada palabra clave, con las actualizaciones de Google señaladas.
+- Después de cada actualización ves qué ha cambiado, y puedes comparar tu web con las de tus competidores.
+- Favoritas, etiquetas, notas y página deseada para cada palabra clave.
+- La tabla se lee mejor, se ordena y tiene filtros. También puedes añadir muchas palabras clave a la vez.
+- Ninguna de estas novedades gasta búsquedas de más en el servicio que utilizas.
 
 ### 0.9.10
 
@@ -159,10 +168,6 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 - Ordo funciona por sí solo. Si en el mismo ordenador tienes también NuAnda Perspicua 2.3.0 o posterior, tus posiciones se ven allí y puedes enviar desde Perspicua consultas para seguir.
 - Una búsqueda interrumpida ya no se guarda como «fuera de la clasificación».
-
-### 0.9.8
-
-- Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
 
 ## ¿Has encontrado un error o quieres una función?
 

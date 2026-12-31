@@ -142,7 +142,16 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.9.10.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.10.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.10.0
+
+- Report in PDF per il cliente, con il tuo logo.
+- Storico completo di ogni parola chiave, con gli aggiornamenti di Google segnalati.
+- Dopo ogni aggiornamento vedi che cosa è cambiato e puoi confrontare il tuo sito con quelli dei concorrenti.
+- Preferite, etichette, note e pagina desiderata per ogni parola chiave.
+- La tabella si legge meglio, si ordina e ha i filtri. Puoi anche aggiungere molte parole chiave insieme.
+- Nessuna di queste novità consuma ricerche in più nel servizio che usi.
 
 ### 0.9.10
 
@@ -156,10 +165,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 - Ordo funziona da solo. Se sullo stesso computer hai anche NuAnda Perspicua 2.3.0 o successivo, le tue posizioni si leggono lì e da Perspicua puoi mandare query da seguire.
 - Una ricerca interrotta non viene più salvata come «fuori classifica».
-
-### 0.9.8
-
-- Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
 
 ## Hai trovato un errore o vuoi una funzione?
 

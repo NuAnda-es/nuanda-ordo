@@ -1,5 +1,14 @@
 # Novità di NuAnda Ordo
 
+## 0.10.0
+
+- Report in PDF per il cliente, con il tuo logo.
+- Storico completo di ogni parola chiave, con gli aggiornamenti di Google segnalati.
+- Dopo ogni aggiornamento vedi che cosa è cambiato e puoi confrontare il tuo sito con quelli dei concorrenti.
+- Preferite, etichette, note e pagina desiderata per ogni parola chiave.
+- La tabella si legge meglio, si ordina e ha i filtri. Puoi anche aggiungere molte parole chiave insieme.
+- Nessuna di queste novità consuma ricerche in più nel servizio che usi.
+
 ## 0.9.10
 
 - Prima di aggiornare vedi quante ricerche farai e, se il tuo servizio lo indica, quante te ne restano. Puoi fermare l'aggiornamento e continuarlo dopo.
