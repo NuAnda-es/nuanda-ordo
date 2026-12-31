@@ -62,6 +62,8 @@ La sezione Aggiornamenti di Google aggiunge il contesto: quando le posizioni si 
 
 Se una posizione scende, ripassa i fattori di posizionamento su Google prima di cambiare qualcosa.
 
+Se usi anche NuAnda Perspicua 2.3.0 o successivo sullo stesso computer, le posizioni misurate da Ordo compaiono lì accanto ai clic, alle impressioni e alla posizione media di Search Console. Da Perspicua mandi a Ordo le query che vuoi seguire.
+
 ## Come fa le ricerche e dove restano i dati
 
 Le ricerche passano da un servizio di risultati (API) che scegli in Impostazioni tra vari fornitori: DataForSEO, SearchApi.io, Serper.dev e SerpApi. Il programma non apre il browser per cercare. Ti serve un account con il servizio scelto, che è un account del servizio stesso e non nostro.
@@ -88,6 +90,7 @@ Puoi anche importare ed esportare i dati.
 - **Concorrenti.** Vedi chi c'è sopra di te. I concorrenti vengono dagli stessi risultati di Google in cui compare il tuo sito.
 - **Storico.** Le posizioni vengono salvate e puoi vedere come cambiano. Il programma ha anche una sezione dedicata agli aggiornamenti di Google.
 - **Un progetto per sito.** Ogni sito è un progetto, con le sue parole chiave, le sue città e i suoi dispositivi.
+- **Collegamento con NuAnda Perspicua.** Se hai anche NuAnda Perspicua, vedi lì le tue posizioni accanto ai dati di Search Console. È facoltativo.
 
 ## Per chi è
 
@@ -122,6 +125,9 @@ Il programma li trova negli stessi risultati di Google in cui cerca il tuo sito 
 **Dove restano i dati e si possono esportare?**  
 Dati, backup e registri restano sul tuo computer, nella cartella che scegli durante l'installazione. Si possono anche importare ed esportare.
 
+**Si collega con NuAnda Perspicua?**  
+Sì, se vuoi. Ordo funziona da solo; se sullo stesso computer hai anche Perspicua 2.3.0 o successivo, apri Ordo una volta e i due si collegano da soli: Perspicua legge le posizioni misurate da Ordo e può mandargli query da seguire. L'app per Android non fa parte di questo collegamento.
+
 **Su quali sistemi funziona?**  
 C'è un programma per Windows, che per installarsi non richiede diritti di amministratore, uno per Mac con chip Apple (M1 o successivo) e macOS 13 o successivo, e anche un'app per Android. Sono indipendenti: il programma per computer e l'app per cellulare hanno ciascuno i propri dati. È in italiano, spagnolo, catalano e inglese.
 
@@ -136,7 +142,12 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.9.8.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.9.9.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.9.9
+
+- Ordo funziona da solo. Se sullo stesso computer hai anche NuAnda Perspicua 2.3.0 o successivo, le tue posizioni si leggono lì e da Perspicua puoi mandare query da seguire.
+- Una ricerca interrotta non viene più salvata come «fuori classifica».
 
 ### 0.9.8
 
@@ -145,10 +156,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 ### 0.9.7
 
 - Solo per Windows: aggiornamento più sicuro. Se qualcosa non riesce, resta la versione di prima, intera.
-
-### 0.9.6
-
-- Solo per Mac: nuovo pacchetto che toglie i resti della versione precedente.
 
 ## Hai trovato un errore o vuoi una funzione?
 

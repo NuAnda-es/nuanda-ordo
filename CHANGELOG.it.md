@@ -1,5 +1,10 @@
 # Novità di NuAnda Ordo
 
+## 0.9.9
+
+- Ordo funziona da solo. Se sullo stesso computer hai anche NuAnda Perspicua 2.3.0 o successivo, le tue posizioni si leggono lì e da Perspicua puoi mandare query da seguire.
+- Una ricerca interrotta non viene più salvata come «fuori classifica».
+
 ## 0.9.8
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.

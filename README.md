@@ -55,6 +55,8 @@ El programa también tiene un apartado con notas sobre las actualizaciones de Go
 
 Si una posición baja, repasa los factores de posicionamiento en Google antes de cambiar nada.
 
+Si usas también NuAnda Perspicua 2.3.0 o posterior en el mismo ordenador, las posiciones que mide Ordo aparecen allí junto a los clics, las impresiones y la posición media de Search Console. Desde Perspicua envías a Ordo las consultas que quieres seguir.
+
 ## Competencia: quién sale por encima de ti
 
 Cuando el programa busca una keyword, guarda los resultados que aparecen antes que tu web. De ahí sale la sección de competencia: las webs que están por encima de ti en cada búsqueda, ciudad y dispositivo.
@@ -91,6 +93,7 @@ Funciona en Windows y en Mac con chip Apple, con un instalador para cada sistema
 - **Quién está por encima.** De los mismos resultados saca los competidores: qué webs aparecen por encima de la tuya en cada búsqueda.
 - **Varias webs, un proyecto por cada una.** Cada web es un proyecto con su dominio y sus keywords. Una agencia o una empresa con varias webs lo lleva todo en el mismo programa.
 - **Tus datos en tu equipo.** La base de datos está en tu ordenador, con copia de seguridad automática al cerrar. Puedes importar y exportar tus keywords y resultados a Excel, CSV o PDF.
+- **Conexión con NuAnda Perspicua.** Si también tienes NuAnda Perspicua, ves allí tus posiciones junto a los datos de Search Console. Es opcional.
 
 ## Para quién es
 
@@ -116,6 +119,9 @@ Uno de estos cuatro, con tu propia clave: DataForSEO (el que recomendamos), Sear
 **¿Cuesta algo usarlo?**  
 Las búsquedas las cobra el servicio que elijas, según sus propias condiciones; NuAnda no cobra ninguna suscripción por ellas. La licencia del programa cuesta 99 € al año, IVA no incluido, y antes puedes probarlo gratis 3 días.
 
+**¿Se conecta con NuAnda Perspicua?**  
+Sí, si quieres. Ordo funciona por sí solo; si en el mismo ordenador tienes también Perspicua 2.3.0 o posterior, abres Ordo una vez y los dos se conectan solos: Perspicua lee las posiciones medidas por Ordo y puede enviarle consultas para seguir. La app para Android no participa en esta conexión.
+
 **¿En qué sistemas funciona?**  
 En Windows y en Mac con chip Apple (M1 o posterior) y macOS 13 o posterior, y en el móvil con la app para Android. Está en español, catalán, italiano e inglés.
 
@@ -139,7 +145,12 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.9.8.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.9.9.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.9.9
+
+- Ordo funciona por sí solo. Si en el mismo ordenador tienes también NuAnda Perspicua 2.3.0 o posterior, tus posiciones se ven allí y puedes enviar desde Perspicua consultas para seguir.
+- Una búsqueda interrumpida ya no se guarda como «fuera de la clasificación».
 
 ### 0.9.8
 
@@ -148,10 +159,6 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 ### 0.9.7
 
 - Solo para Windows: actualización más segura. Si algo falla, se conserva entera la versión anterior.
-
-### 0.9.6
-
-- Solo para Mac: nuevo paquete que retira los restos de la versión anterior.
 
 ## ¿Has encontrado un error o quieres una función?
 

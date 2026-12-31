@@ -62,6 +62,8 @@ La secció Actualitzacions de Google hi afegeix el context: quan les posicions e
 
 Si una posició baixa, repassa els factors de posicionament a Google abans de canviar res.
 
+Si també fas servir NuAnda Perspicua 2.3.0 o posterior al mateix ordinador, les posicions que mesura Ordo hi apareixen al costat dels clics, les impressions i la posició mitjana de Search Console. Des de Perspicua envies a Ordo les consultes que vols seguir.
+
 ## Com fa les cerques i on es desen les dades
 
 Les cerques passen per un servei de resultats (API) que tries a Configuració entre diversos proveïdors: DataForSEO, SearchApi.io, Serper.dev i SerpApi. El programa no obre el navegador per cercar. Necessites un compte amb el servei que triïs, que és un compte del mateix servei i no nostre.
@@ -88,6 +90,7 @@ També pots importar i exportar les dades.
 - **Competidors.** Veus qui hi ha per sobre teu. Els competidors surten dels mateixos resultats de Google on apareix el teu web.
 - **Historial.** Les posicions es desen i pots veure com evolucionen. El programa té també una secció d'actualitzacions de Google.
 - **Un projecte per web.** Cada web és un projecte, amb les seves paraules clau, les seves ciutats i els seus dispositius.
+- **Connexió amb NuAnda Perspicua.** Si també tens NuAnda Perspicua, hi veus les teves posicions al costat de les dades de Search Console. És opcional.
 
 ## Per a qui és
 
@@ -122,6 +125,9 @@ El programa els troba als mateixos resultats de Google on cerca el teu web i els
 **On es desen les dades i es poden exportar?**  
 Les dades, les còpies de seguretat i els registres es queden al teu ordinador, a la carpeta que tries en instal·lar-lo. També es poden importar i exportar.
 
+**Es connecta amb NuAnda Perspicua?**  
+Sí, si vols. Ordo funciona tot sol; si al mateix ordinador també tens Perspicua 2.3.0 o posterior, obres Ordo una vegada i tots dos es connecten sols: Perspicua llegeix les posicions mesurades per Ordo i li pot enviar consultes per seguir. L'app per a Android no participa en aquesta connexió.
+
 **En quins sistemes funciona?**  
 Hi ha un programa per a Windows, que no necessita drets d'administrador per instal·lar-se, un per a Mac amb xip Apple (M1 o posterior) i macOS 13 o posterior, i també una aplicació per a Android. Són independents: el programa de l'ordinador i l'aplicació del mòbil tenen cadascun les seves dades. Està en català, castellà, italià i anglès.
 
@@ -136,7 +142,12 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.9.8.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.9.9.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.9.9
+
+- Ordo funciona tot sol. Si al mateix ordinador també tens NuAnda Perspicua 2.3.0 o posterior, les teves posicions es veuen allà i pots enviar des de Perspicua consultes per seguir.
+- Una cerca interrompuda ja no es desa com a «fora de la classificació».
 
 ### 0.9.8
 
@@ -145,10 +156,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 ### 0.9.7
 
 - Només per a Windows: actualització més segura. Si alguna cosa falla, es conserva sencera la versió anterior.
-
-### 0.9.6
-
-- Només per a Mac: nou paquet que retira les restes de la versió anterior.
 
 ## Has trobat un error o vols una funció?
 
