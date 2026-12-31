@@ -1,5 +1,13 @@
 # Novedades de NuAnda Ordo
 
+## 0.11.0
+
+- Ves dónde aparece de verdad tu web en Google: respuesta de IA, imágenes, mapa, vídeos, noticias y otros elementos. Los iconos salen desde la primera actualización hecha con esta versión, si tu servicio de búsqueda da ese dato.
+- Búsquedas al mes de cada palabra clave y visibilidad estimada de tu web.
+- «Buscar keywords» te ayuda a descubrir palabras clave nuevas.
+- Las búsquedas al mes y «Buscar keywords» usan tu cuenta de DataForSEO, que es de pago. Ves el coste antes de cada consulta.
+- Si quieres, Ordo también busca tu web en las respuestas de IA. La opción viene desactivada, porque puede gastar búsquedas de más.
+
 ## 0.10.0
 
 - Informe en PDF para el cliente, con tu logo.

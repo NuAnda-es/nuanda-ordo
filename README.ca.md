@@ -142,7 +142,15 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.10.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.11.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.11.0
+
+- Veus on surt de veritat el teu web a Google: resposta d'IA, imatges, mapa, vídeos, notícies i altres elements. Les icones surten a partir de la primera actualització feta amb aquesta versió, si el teu servei de cerca dona aquesta dada.
+- Cerques al mes de cada paraula clau i visibilitat estimada del teu web.
+- «Troba paraules clau» t'ajuda a descobrir paraules clau noves.
+- Les cerques al mes i «Troba paraules clau» fan servir el teu compte de DataForSEO, que és de pagament. Veus el cost abans de cada consulta.
+- Si vols, Ordo també busca el teu web a les respostes d'IA. L'opció ve desactivada, perquè pot gastar cerques de més.
 
 ### 0.10.0
 
@@ -160,11 +168,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 - Exportes només el projecte que triïs i pots importar els CSV desats amb Excel.
 - Si les dades es fan malbé, Ordo et proposa recuperar l'última còpia. Les còpies automàtiques antigues es redueixen soles; les que fas a mà no es toquen.
 - La llicència ja no apareix com a caducada quan no hi ha internet: només cal connectar-se per confirmar-la.
-
-### 0.9.9
-
-- Ordo funciona tot sol. Si al mateix ordinador també tens NuAnda Perspicua 2.3.0 o posterior, les teves posicions es veuen allà i pots enviar des de Perspicua consultes per seguir.
-- Una cerca interrompuda ja no es desa com a «fora de la classificació».
 
 ## Has trobat un error o vols una funció?
 

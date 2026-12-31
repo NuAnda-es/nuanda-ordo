@@ -142,7 +142,15 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.10.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.11.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.11.0
+
+- Vedi dove compare davvero il tuo sito su Google: risposta dell'IA, immagini, mappa, video, notizie e altri elementi. Le icone compaiono dal primo aggiornamento fatto con questa versione, se il tuo servizio di ricerca fornisce questo dato.
+- Ricerche al mese di ogni parola chiave e visibilità stimata del tuo sito.
+- «Trova keyword» ti aiuta a scoprire parole chiave nuove.
+- Le ricerche al mese e «Trova keyword» usano il tuo account DataForSEO, che è a pagamento. Vedi il costo prima di ogni richiesta.
+- Se vuoi, Ordo cerca il tuo sito anche nelle risposte dell'IA. L'opzione è spenta, perché può consumare ricerche in più.
 
 ### 0.10.0
 
@@ -160,11 +168,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 - Esporti solo il progetto che scegli e puoi importare i CSV salvati con Excel.
 - Se i dati si rovinano, Ordo ti propone di recuperare l'ultima copia. Le copie automatiche vecchie si riducono da sole; quelle fatte a mano non si toccano.
 - La licenza non risulta più scaduta quando manca internet: basta collegarsi per confermarla.
-
-### 0.9.9
-
-- Ordo funziona da solo. Se sullo stesso computer hai anche NuAnda Perspicua 2.3.0 o successivo, le tue posizioni si leggono lì e da Perspicua puoi mandare query da seguire.
-- Una ricerca interrotta non viene più salvata come «fuori classifica».
 
 ## Hai trovato un errore o vuoi una funzione?
 

@@ -1,5 +1,13 @@
 # Novità di NuAnda Ordo
 
+## 0.11.0
+
+- Vedi dove compare davvero il tuo sito su Google: risposta dell'IA, immagini, mappa, video, notizie e altri elementi. Le icone compaiono dal primo aggiornamento fatto con questa versione, se il tuo servizio di ricerca fornisce questo dato.
+- Ricerche al mese di ogni parola chiave e visibilità stimata del tuo sito.
+- «Trova keyword» ti aiuta a scoprire parole chiave nuove.
+- Le ricerche al mese e «Trova keyword» usano il tuo account DataForSEO, che è a pagamento. Vedi il costo prima di ogni richiesta.
+- Se vuoi, Ordo cerca il tuo sito anche nelle risposte dell'IA. L'opzione è spenta, perché può consumare ricerche in più.
+
 ## 0.10.0
 
 - Report in PDF per il cliente, con il tuo logo.

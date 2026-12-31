@@ -1,5 +1,13 @@
 # Novetats de NuAnda Ordo
 
+## 0.11.0
+
+- Veus on surt de veritat el teu web a Google: resposta d'IA, imatges, mapa, vídeos, notícies i altres elements. Les icones surten a partir de la primera actualització feta amb aquesta versió, si el teu servei de cerca dona aquesta dada.
+- Cerques al mes de cada paraula clau i visibilitat estimada del teu web.
+- «Troba paraules clau» t'ajuda a descobrir paraules clau noves.
+- Les cerques al mes i «Troba paraules clau» fan servir el teu compte de DataForSEO, que és de pagament. Veus el cost abans de cada consulta.
+- Si vols, Ordo també busca el teu web a les respostes d'IA. L'opció ve desactivada, perquè pot gastar cerques de més.
+
 ## 0.10.0
 
 - Informe en PDF per al client, amb el teu logotip.

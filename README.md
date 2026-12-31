@@ -145,7 +145,15 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.10.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.11.0.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.11.0
+
+- Ves dónde aparece de verdad tu web en Google: respuesta de IA, imágenes, mapa, vídeos, noticias y otros elementos. Los iconos salen desde la primera actualización hecha con esta versión, si tu servicio de búsqueda da ese dato.
+- Búsquedas al mes de cada palabra clave y visibilidad estimada de tu web.
+- «Buscar keywords» te ayuda a descubrir palabras clave nuevas.
+- Las búsquedas al mes y «Buscar keywords» usan tu cuenta de DataForSEO, que es de pago. Ves el coste antes de cada consulta.
+- Si quieres, Ordo también busca tu web en las respuestas de IA. La opción viene desactivada, porque puede gastar búsquedas de más.
 
 ### 0.10.0
 
@@ -163,11 +171,6 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 - Exportas solo el proyecto que elijas y puedes importar los CSV guardados con Excel.
 - Si los datos se dañan, Ordo te propone recuperar la última copia. Las copias automáticas antiguas se reducen solas; las que haces a mano no se tocan.
 - La licencia ya no aparece como caducada cuando no hay internet: basta con conectarse para confirmarla.
-
-### 0.9.9
-
-- Ordo funciona por sí solo. Si en el mismo ordenador tienes también NuAnda Perspicua 2.3.0 o posterior, tus posiciones se ven allí y puedes enviar desde Perspicua consultas para seguir.
-- Una búsqueda interrumpida ya no se guarda como «fuera de la clasificación».
 
 ## ¿Has encontrado un error o quieres una función?
 
