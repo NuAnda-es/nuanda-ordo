@@ -1,5 +1,13 @@
 # Novità di NuAnda Ordo
 
+## 0.9.10
+
+- Prima di aggiornare vedi quante ricerche farai e, se il tuo servizio lo indica, quante te ne restano. Puoi fermare l'aggiornamento e continuarlo dopo.
+- L'aggiornamento automatico funziona con tutti i servizi di ricerca e puoi impostare un limite di ricerche all'ora.
+- Esporti solo il progetto che scegli e puoi importare i CSV salvati con Excel.
+- Se i dati si rovinano, Ordo ti propone di recuperare l'ultima copia. Le copie automatiche vecchie si riducono da sole; quelle fatte a mano non si toccano.
+- La licenza non risulta più scaduta quando manca internet: basta collegarsi per confermarla.
+
 ## 0.9.9
 
 - Ordo funziona da solo. Se sullo stesso computer hai anche NuAnda Perspicua 2.3.0 o successivo, le tue posizioni si leggono lì e da Perspicua puoi mandare query da seguire.

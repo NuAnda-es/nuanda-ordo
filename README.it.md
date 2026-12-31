@@ -142,7 +142,15 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 
 ## Novità
 
-**Versione attuale: 0.9.9.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.9.10.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.9.10
+
+- Prima di aggiornare vedi quante ricerche farai e, se il tuo servizio lo indica, quante te ne restano. Puoi fermare l'aggiornamento e continuarlo dopo.
+- L'aggiornamento automatico funziona con tutti i servizi di ricerca e puoi impostare un limite di ricerche all'ora.
+- Esporti solo il progetto che scegli e puoi importare i CSV salvati con Excel.
+- Se i dati si rovinano, Ordo ti propone di recuperare l'ultima copia. Le copie automatiche vecchie si riducono da sole; quelle fatte a mano non si toccano.
+- La licenza non risulta più scaduta quando manca internet: basta collegarsi per confermarla.
 
 ### 0.9.9
 
@@ -152,10 +160,6 @@ Su richiesta sì: adattiamo il programma o ne realizziamo una versione su misura
 ### 0.9.8
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti: il programma ti risponde sempre.
-
-### 0.9.7
-
-- Solo per Windows: aggiornamento più sicuro. Se qualcosa non riesce, resta la versione di prima, intera.
 
 ## Hai trovato un errore o vuoi una funzione?
 

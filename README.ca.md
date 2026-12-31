@@ -142,7 +142,15 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 
 ## Novetats
 
-**Versió actual: 0.9.9.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.9.10.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.9.10
+
+- Abans d'actualitzar veus quantes cerques faràs i, si el teu servei ho indica, quantes te'n queden. Pots aturar l'actualització i continuar-la després.
+- L'actualització automàtica funciona amb tots els serveis de cerca i pots posar un límit de cerques per hora.
+- Exportes només el projecte que triïs i pots importar els CSV desats amb Excel.
+- Si les dades es fan malbé, Ordo et proposa recuperar l'última còpia. Les còpies automàtiques antigues es redueixen soles; les que fas a mà no es toquen.
+- La llicència ja no apareix com a caducada quan no hi ha internet: només cal connectar-se per confirmar-la.
 
 ### 0.9.9
 
@@ -152,10 +160,6 @@ Sí. Si ens ho demanes, adaptem el programa o en fem una versió a mida per a le
 ### 0.9.8
 
 - Fes clic al número de versió, a baix, per buscar actualitzacions: el programa sempre et respon.
-
-### 0.9.7
-
-- Només per a Windows: actualització més segura. Si alguna cosa falla, es conserva sencera la versió anterior.
 
 ## Has trobat un error o vols una funció?
 

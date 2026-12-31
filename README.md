@@ -145,7 +145,15 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 
 ## Novedades
 
-**Versión actual: 0.9.9.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.9.10.** Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.9.10
+
+- Antes de actualizar ves cuántas búsquedas vas a hacer y, si tu servicio lo indica, cuántas te quedan. Puedes detener la actualización y continuarla después.
+- La actualización automática funciona con todos los servicios de búsqueda y puedes poner un límite de búsquedas por hora.
+- Exportas solo el proyecto que elijas y puedes importar los CSV guardados con Excel.
+- Si los datos se dañan, Ordo te propone recuperar la última copia. Las copias automáticas antiguas se reducen solas; las que haces a mano no se tocan.
+- La licencia ya no aparece como caducada cuando no hay internet: basta con conectarse para confirmarla.
 
 ### 0.9.9
 
@@ -155,10 +163,6 @@ Sí. Al añadir una keyword marcas las ciudades (Madrid, Barcelona, Valencia, Se
 ### 0.9.8
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones: el programa siempre te responde.
-
-### 0.9.7
-
-- Solo para Windows: actualización más segura. Si algo falla, se conserva entera la versión anterior.
 
 ## ¿Has encontrado un error o quieres una función?
 

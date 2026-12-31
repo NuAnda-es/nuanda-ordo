@@ -1,5 +1,13 @@
 # Novetats de NuAnda Ordo
 
+## 0.9.10
+
+- Abans d'actualitzar veus quantes cerques faràs i, si el teu servei ho indica, quantes te'n queden. Pots aturar l'actualització i continuar-la després.
+- L'actualització automàtica funciona amb tots els serveis de cerca i pots posar un límit de cerques per hora.
+- Exportes només el projecte que triïs i pots importar els CSV desats amb Excel.
+- Si les dades es fan malbé, Ordo et proposa recuperar l'última còpia. Les còpies automàtiques antigues es redueixen soles; les que fas a mà no es toquen.
+- La llicència ja no apareix com a caducada quan no hi ha internet: només cal connectar-se per confirmar-la.
+
 ## 0.9.9
 
 - Ordo funciona tot sol. Si al mateix ordinador també tens NuAnda Perspicua 2.3.0 o posterior, les teves posicions es veuen allà i pots enviar des de Perspicua consultes per seguir.
